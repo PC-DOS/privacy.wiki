@@ -1,4 +1,3 @@
-### PC DOS Workshop Privacy Policy<br>
 PC-DOS Workshop respects your privacy. <br>
 We promise that: We won't access your personal data without your authorization or monitoring.<br>
 <br>
