@@ -6,6 +6,7 @@ Thanks a lot for your support!<br>
 PC-DOS Workshop<br>
 Revision: 2017, July. 31st (UTC+08:00, China Standard Time, CST)<br>
 <br>
+
 ### PC-DOS Workshop 隐私权声明<br>
 我们承诺保护您的隐私。<br>
 我们知道，您的隐私是您的重要财富，因此我们郑重承诺: <br>
@@ -19,6 +20,7 @@ Revision: 2017, July. 31st (UTC+08:00, China Standard Time, CST)<br>
 PC-DOS WORKSHOP<br>
 修订: 中国，中原标准时间 2017年07月31日<br>
 <br>
+
 ### PC-DOS Workshop 隱私權聲明<br>
 我們承諾保護您的隱私。<br>
 我們知道，您的隱私是您的重要財富，因此我們鄭重承諾：<br>
